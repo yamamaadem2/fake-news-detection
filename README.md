@@ -44,7 +44,7 @@ A full write-up with methodology and analysis is included in [`Fake News Detecti
 **Requirements:** Python 3.10+
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fake-news-detection.git
+git clone https://github.com/yamamaadem2/fake-news-detection.git
 cd fake-news-detection
 
 python3 -m venv .venv
